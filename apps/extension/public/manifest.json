@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Zé Byte e Chico Mega — Métricas",
+  "version": "0.1.0",
+  "description": "Captura manual e local de métricas visíveis nas plataformas oficiais.",
+  "permissions": ["activeTab"],
+  "host_permissions": [
+    "https://artists.spotify.com/*",
+    "https://artists.amazonmusic.com/*",
+    "https://studio.youtube.com/*"
+  ],
+  "action": {
+    "default_title": "Capturar métricas",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://artists.spotify.com/*",
+        "https://artists.amazonmusic.com/*",
+        "https://studio.youtube.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "streaming-analytics@zbytechicomega.local",
+      "strict_min_version": "109.0"
+    }
+  }
+}

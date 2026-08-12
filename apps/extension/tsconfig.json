@@ -1,0 +1,5 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": { "types": ["node", "webextension-polyfill"] },
+  "include": ["src/**/*.ts", "vite.config.ts", "vite.content.config.ts"]
+}

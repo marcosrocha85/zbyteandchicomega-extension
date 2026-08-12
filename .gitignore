@@ -1,0 +1,10 @@
+node_modules/
+.pnpm-store/
+dist/
+.nuxt/
+.output/
+.data/
+coverage/
+*.zip
+*.xpi
+.DS_Store

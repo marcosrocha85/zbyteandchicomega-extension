@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Métricas — Zé Byte e Chico Mega</title>
+  </head>
+  <body>
+    <main class="popup-shell">
+      <header>
+        <p class="eyebrow">Zé Byte e Chico Mega</p>
+        <h1>Métricas de streaming</h1>
+        <p id="platform" class="platform">Identificando a página atual…</p>
+      </header>
+
+      <button id="capture" class="primary" type="button" disabled>Capturar métricas</button>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+
+      <div class="actions" aria-label="Dados locais">
+        <button id="export" type="button">Exportar JSON</button>
+        <button id="import" type="button">Importar JSON</button>
+        <input id="import-file" type="file" accept="application/json,.json" hidden />
+      </div>
+
+      <button id="dashboard" class="link-button" type="button">Abrir dashboard local</button>
+      <p class="privacy">A captura só ocorre ao clicar. Nenhuma credencial ou cookie é armazenado.</p>
+    </main>
+    <script type="module" src="/src/popup.ts"></script>
+  </body>
+</html>
